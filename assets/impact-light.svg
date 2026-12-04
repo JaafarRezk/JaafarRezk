@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Engineering impact</title>
+  <desc id="d">Charts: 95% cache hit rate; API 480→290 ms; queue 150→420 jobs/min; deploys 18→6 min; backend 620→480 ms.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F6FA"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0D9488"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#0D1117" stroke-opacity=".04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="400" rx="16"/></clipPath>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D9488"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <text x="64" y="58" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="650">Engineering impact</text>
+    <text x="64" y="82" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Measured before / after, in production</text>
+    <circle cx="200" cy="212" r="92" stroke="#EAEEF2" stroke-width="18"/>
+    <circle cx="200" cy="212" r="92" stroke="url(#ring)" stroke-width="18" stroke-linecap="round"
+            stroke-dasharray="0 578.1" transform="rotate(-90 200 212)">
+      <animate attributeName="stroke-dasharray" from="0 578.1" to="549.2 578.1" dur="1.8s" begin=".2s" fill="freeze"
+               calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/>
+    </circle>
+    <text x="200" y="220" text-anchor="middle" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="750">95%</text>
+    <text x="200" y="246" text-anchor="middle" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">served from cache</text>
+    <path d="M400 70V350" stroke="#D0D7DE"/><text x="470" y="70" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">API response time</text>
+    <text x="1110" y="70" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" opacity="0">−40%
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1.35s" fill="freeze"/></text>
+    <rect x="470" y="82" width="560.0" height="10" rx="5" fill="#EAEEF2"/>
+    <text x="1040.0" y="91" fill="#8C959F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">480 ms</text>
+    <rect x="470" y="98" width="0" height="10" rx="5" fill="url(#ac)">
+      <animate attributeName="width" from="0" to="338.3" dur="1.1s" begin="0.35s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="818.3" y="107" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" opacity="0">290 ms
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1.25s" fill="freeze"/></text><text x="470" y="146" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Queue throughput</text>
+    <text x="1110" y="146" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" opacity="0">2.8×
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1.60s" fill="freeze"/></text>
+    <rect x="470" y="158" width="200.0" height="10" rx="5" fill="#EAEEF2"/>
+    <text x="680.0" y="167" fill="#8C959F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">150 jobs/min</text>
+    <rect x="470" y="174" width="0" height="10" rx="5" fill="url(#ac)">
+      <animate attributeName="width" from="0" to="560.0" dur="1.1s" begin="0.60s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="1040.0" y="183" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" opacity="0">420 jobs/min
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1.50s" fill="freeze"/></text><text x="470" y="222" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">CI/CD deploy time</text>
+    <text x="1110" y="222" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" opacity="0">−67%
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1.85s" fill="freeze"/></text>
+    <rect x="470" y="234" width="560.0" height="10" rx="5" fill="#EAEEF2"/>
+    <text x="1040.0" y="243" fill="#8C959F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">18 min</text>
+    <rect x="470" y="250" width="0" height="10" rx="5" fill="url(#ac)">
+      <animate attributeName="width" from="0" to="186.7" dur="1.1s" begin="0.85s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="666.7" y="259" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" opacity="0">6 min
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="1.75s" fill="freeze"/></text><text x="470" y="298" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Backend latency (Ajwaa)</text>
+    <text x="1110" y="298" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" opacity="0">−23%
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="2.10s" fill="freeze"/></text>
+    <rect x="470" y="310" width="560.0" height="10" rx="5" fill="#EAEEF2"/>
+    <text x="1040.0" y="319" fill="#8C959F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">620 ms</text>
+    <rect x="470" y="326" width="0" height="10" rx="5" fill="url(#ac)">
+      <animate attributeName="width" from="0" to="433.5" dur="1.1s" begin="1.10s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="913.5" y="335" fill="#24292F" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" opacity="0">480 ms
+      <animate attributeName="opacity" from="0" to="1" dur=".4s" begin="2.00s" fill="freeze"/></text><rect x="470" y="362" width="18" height="8" rx="4" fill="#EAEEF2"/>
+    <text x="496" y="370" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12">Before</text>
+    <rect x="560" y="362" width="18" height="8" rx="4" fill="url(#ac)"/>
+    <text x="586" y="370" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12">After</text>
+    <text x="1110" y="370" text-anchor="end" fill="#8C959F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12">+ 25–45% faster SQL on 1.2M+ row tables</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="399" rx="15.5" stroke="#D0D7DE"/>
+</svg>

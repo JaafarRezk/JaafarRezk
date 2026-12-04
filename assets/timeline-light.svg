@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Experience timeline</title>
+  <desc id="d">2025 – now: Full-Stack Developer at MITEMAVERICK; 2025 – now: Full-Stack Developer at Codify; 2024: Full-Stack Developer at Ajwaa Tourism &amp; Travel; 2024: Back-End Developer at Ather Company; 2023: Laravel Developer at Maizny Company</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F6FA"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0D9488"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#0D1117" stroke-opacity=".04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="470" rx="16"/></clipPath>
+    <linearGradient id="vline" x1="0" y1="88" x2="0" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#0D9488"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="470" fill="url(#bg)"/>
+    <text x="60" y="52" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="650">Experience</text>
+    <path d="M226 88V430" stroke="#D0D7DE" stroke-width="2"/>
+    <path d="M226 88V88" stroke="url(#vline)" stroke-width="2">
+      <animate attributeName="d" from="M226 88V88" to="M226 88V430" dur="2.4s" fill="freeze"/></path><g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="16 0" to="0 0" dur=".5s" begin="0.2s" fill="freeze"/>
+      <text x="196" y="117" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">2025 – now</text>
+      <circle cx="226" cy="112" r="7" stroke="#0D9488" fill="none">
+        <animate attributeName="r" values="7;15" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+      <circle cx="226" cy="112" r="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="256" y="118" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="650">MITEMAVERICK</text>
+      <text x="256" y="142" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Full-Stack Developer</text>
+      <text x="1140" y="118" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">AI bilingual search · 3-tier cache</text>
+    </g><g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="16 0" to="0 0" dur=".5s" begin="0.6s" fill="freeze"/>
+      <text x="196" y="191" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">2025 – now</text>
+      <circle cx="226" cy="186" r="7" stroke="#0D9488" fill="none">
+        <animate attributeName="r" values="7;15" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".8;0" dur="1.8s" repeatCount="indefinite"/></circle>
+      <circle cx="226" cy="186" r="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="256" y="192" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="650">Codify</text>
+      <text x="256" y="216" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Full-Stack Developer</text>
+      <text x="1140" y="192" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">−40% latency · 2.8× throughput</text>
+    </g><g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur=".5s" begin="1.0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="16 0" to="0 0" dur=".5s" begin="1.0s" fill="freeze"/>
+      <text x="196" y="265" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">2024</text>
+      
+      <circle cx="226" cy="260" r="7" fill="#FFFFFF" stroke="#8C959F" stroke-width="2.5"/>
+      <text x="256" y="266" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="650">Ajwaa Tourism &amp; Travel</text>
+      <text x="256" y="290" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Full-Stack Developer</text>
+      <text x="1140" y="266" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">+11% conversion · −35% DB load</text>
+    </g><g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur=".5s" begin="1.4s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="16 0" to="0 0" dur=".5s" begin="1.4s" fill="freeze"/>
+      <text x="196" y="339" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">2024</text>
+      
+      <circle cx="226" cy="334" r="7" fill="#FFFFFF" stroke="#8C959F" stroke-width="2.5"/>
+      <text x="256" y="340" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="650">Ather Company</text>
+      <text x="256" y="364" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Back-End Developer</text>
+      <text x="1140" y="340" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">Laravel APIs · WebSockets</text>
+    </g><g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur=".5s" begin="1.8s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="16 0" to="0 0" dur=".5s" begin="1.8s" fill="freeze"/>
+      <text x="196" y="413" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">2023</text>
+      
+      <circle cx="226" cy="408" r="7" fill="#FFFFFF" stroke="#8C959F" stroke-width="2.5"/>
+      <text x="256" y="414" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="650">Maizny Company</text>
+      <text x="256" y="438" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Laravel Developer</text>
+      <text x="1140" y="414" text-anchor="end" fill="#0D9488" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13">−25% API time · OAuth2</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="469" rx="15.5" stroke="#D0D7DE"/>
+</svg>
