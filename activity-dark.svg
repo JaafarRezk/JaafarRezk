@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Contribution activity</title>
+  <desc id="d">1472 contributions in the last year</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1117"/><stop offset="1" stop-color="#0F1A26"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#2DD4BF"/><stop offset=".5" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#FFFFFF" stroke-opacity=".035"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="16"/></clipPath>
+    <linearGradient id="area" x1="0" y1="90" x2="0" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity=".35"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="lineg" x1="70" y1="0" x2="1150" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/><stop offset=".5" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <clipPath id="reveal"><rect x="0" y="0" width="0" height="320">
+      <animate attributeName="width" from="0" to="1200" dur="2.2s" begin=".2s" fill="freeze" calcMode="spline" keySplines=".3 .6 .3 1" keyTimes="0;1"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <text x="70" y="48" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="650">Contribution activity</text>
+    <text x="70" y="72" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">1472 contributions in the last year · weekly totals</text>
+    <path d="M70 250.0H1150" stroke="#30363D" stroke-opacity=".6" stroke-dasharray="2 6"/>
+    <text x="58" y="254.0" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">0</text><path d="M70 210.0H1150" stroke="#30363D" stroke-opacity=".6" stroke-dasharray="2 6"/>
+    <text x="58" y="214.0" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">57</text><path d="M70 170.0H1150" stroke="#30363D" stroke-opacity=".6" stroke-dasharray="2 6"/>
+    <text x="58" y="174.0" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">114</text><path d="M70 130.0H1150" stroke="#30363D" stroke-opacity=".6" stroke-dasharray="2 6"/>
+    <text x="58" y="134.0" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">172</text><path d="M70 90.0H1150" stroke="#30363D" stroke-opacity=".6" stroke-dasharray="2 6"/>
+    <text x="58" y="94.0" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">229</text>
+    <g clip-path="url(#reveal)">
+      <path d="M70.0 246.5 C73.5 246.5 83.8 246.7 90.8 246.5 C97.7 246.3 104.6 244.8 111.5 245.1 C118.5 245.5 125.4 247.9 132.3 248.6 C139.2 249.3 146.2 249.1 153.1 249.3 C160.0 249.5 166.9 250.0 173.8 250.0 C180.8 249.8 187.7 248.4 194.6 247.9 C201.5 247.4 208.5 247.2 215.4 247.2 C222.3 247.2 229.2 248.5 236.2 247.9 C243.1 247.3 250.0 244.3 256.9 243.7 C263.8 243.1 270.8 245.5 277.7 244.4 C284.6 243.4 291.5 237.4 298.5 237.4 C305.4 237.4 312.3 244.2 319.2 244.4 C326.2 244.6 333.1 239.3 340.0 238.8 C346.9 238.4 353.8 240.9 360.8 241.6 C367.7 242.3 374.6 244.4 381.5 243.0 C388.5 241.6 395.4 233.9 402.3 233.2 C409.2 232.5 416.2 238.0 423.1 238.8 C430.0 239.6 436.9 236.7 443.8 238.1 C450.8 239.5 457.7 245.9 464.6 247.2 C471.5 248.5 478.5 245.8 485.4 245.8 C492.3 245.8 499.2 246.6 506.2 247.2 C513.1 247.8 520.0 248.8 526.9 249.3 C533.8 249.8 540.8 250.0 547.7 250.0 C554.6 250.0 561.5 249.3 568.5 249.3 C575.4 249.3 582.3 249.9 589.2 250.0 C596.2 250.0 603.1 250.0 610.0 250.0 C616.9 249.5 623.8 247.3 630.8 247.2 C637.7 247.1 644.6 249.3 651.5 249.3 C658.5 249.3 665.4 247.1 672.3 247.2 C679.2 247.3 686.2 249.8 693.1 250.0 C700.0 250.0 706.9 248.6 713.8 248.6 C720.8 248.6 727.7 249.8 734.6 250.0 C741.5 250.0 748.5 250.0 755.4 250.0 C762.3 249.8 769.2 248.8 776.2 248.6 C783.1 248.4 790.0 248.6 796.9 248.6 C803.8 248.6 810.8 248.4 817.7 248.6 C824.6 248.8 831.5 249.8 838.5 250.0 C845.4 250.0 852.3 250.0 859.2 250.0 C866.2 250.0 873.1 250.0 880.0 250.0 C886.9 250.0 893.8 250.0 900.8 250.0 C907.7 250.0 914.6 250.0 921.5 250.0 C928.5 250.0 935.4 250.0 942.3 250.0 C949.2 250.0 956.2 250.0 963.1 250.0 C970.0 250.0 976.9 250.0 983.8 250.0 C990.8 236.3 997.7 191.2 1004.6 167.6 C1011.5 143.9 1018.5 109.4 1025.4 108.2 C1032.3 106.9 1039.2 162.9 1046.2 159.9 C1053.1 156.8 1060.0 87.3 1066.9 90.0 C1073.8 92.7 1080.8 171.7 1087.7 175.9 C1094.6 180.1 1101.5 120.7 1108.5 115.2 C1115.4 109.6 1122.3 136.1 1129.2 142.4 C1136.2 148.7 1146.5 151.1 1150.0 152.9 L1150 250 L70 250 Z" fill="url(#area)"/>
+      <path d="M70.0 246.5 C73.5 246.5 83.8 246.7 90.8 246.5 C97.7 246.3 104.6 244.8 111.5 245.1 C118.5 245.5 125.4 247.9 132.3 248.6 C139.2 249.3 146.2 249.1 153.1 249.3 C160.0 249.5 166.9 250.0 173.8 250.0 C180.8 249.8 187.7 248.4 194.6 247.9 C201.5 247.4 208.5 247.2 215.4 247.2 C222.3 247.2 229.2 248.5 236.2 247.9 C243.1 247.3 250.0 244.3 256.9 243.7 C263.8 243.1 270.8 245.5 277.7 244.4 C284.6 243.4 291.5 237.4 298.5 237.4 C305.4 237.4 312.3 244.2 319.2 244.4 C326.2 244.6 333.1 239.3 340.0 238.8 C346.9 238.4 353.8 240.9 360.8 241.6 C367.7 242.3 374.6 244.4 381.5 243.0 C388.5 241.6 395.4 233.9 402.3 233.2 C409.2 232.5 416.2 238.0 423.1 238.8 C430.0 239.6 436.9 236.7 443.8 238.1 C450.8 239.5 457.7 245.9 464.6 247.2 C471.5 248.5 478.5 245.8 485.4 245.8 C492.3 245.8 499.2 246.6 506.2 247.2 C513.1 247.8 520.0 248.8 526.9 249.3 C533.8 249.8 540.8 250.0 547.7 250.0 C554.6 250.0 561.5 249.3 568.5 249.3 C575.4 249.3 582.3 249.9 589.2 250.0 C596.2 250.0 603.1 250.0 610.0 250.0 C616.9 249.5 623.8 247.3 630.8 247.2 C637.7 247.1 644.6 249.3 651.5 249.3 C658.5 249.3 665.4 247.1 672.3 247.2 C679.2 247.3 686.2 249.8 693.1 250.0 C700.0 250.0 706.9 248.6 713.8 248.6 C720.8 248.6 727.7 249.8 734.6 250.0 C741.5 250.0 748.5 250.0 755.4 250.0 C762.3 249.8 769.2 248.8 776.2 248.6 C783.1 248.4 790.0 248.6 796.9 248.6 C803.8 248.6 810.8 248.4 817.7 248.6 C824.6 248.8 831.5 249.8 838.5 250.0 C845.4 250.0 852.3 250.0 859.2 250.0 C866.2 250.0 873.1 250.0 880.0 250.0 C886.9 250.0 893.8 250.0 900.8 250.0 C907.7 250.0 914.6 250.0 921.5 250.0 C928.5 250.0 935.4 250.0 942.3 250.0 C949.2 250.0 956.2 250.0 963.1 250.0 C970.0 250.0 976.9 250.0 983.8 250.0 C990.8 236.3 997.7 191.2 1004.6 167.6 C1011.5 143.9 1018.5 109.4 1025.4 108.2 C1032.3 106.9 1039.2 162.9 1046.2 159.9 C1053.1 156.8 1060.0 87.3 1066.9 90.0 C1073.8 92.7 1080.8 171.7 1087.7 175.9 C1094.6 180.1 1101.5 120.7 1108.5 115.2 C1115.4 109.6 1122.3 136.1 1129.2 142.4 C1136.2 148.7 1146.5 151.1 1150.0 152.9" stroke="url(#lineg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="2.2s" fill="freeze"/>
+      <circle cx="1066.9" cy="90.0" r="5" fill="#0D1117" stroke="#60A5FA" stroke-width="2.5"/>
+      <circle cx="1066.9" cy="90.0" r="5" stroke="#60A5FA">
+        <animate attributeName="r" values="5;14" dur="1.8s" begin="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".8;0" dur="1.8s" begin="2.2s" repeatCount="indefinite"/></circle>
+      <text x="1066.9" y="74.0" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">peak · 229</text>
+    </g>
+    <text x="70" y="280" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">52 weeks ago</text>
+    <text x="1150" y="280" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">this week</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="15.5" stroke="#30363D"/>
+</svg>
