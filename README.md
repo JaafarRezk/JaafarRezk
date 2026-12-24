@@ -10,7 +10,7 @@
 
 <br /><br />
 
-<a href="https://jaafar-rizk-portfolioite.base44.app/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://jaafarrezk.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/jaafar-rezk-software-engineer-full-stack-developer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:jaafarrezk98@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=JaafarRezk&label=Profile%20views&color=24292f&style=for-the-badge" alt="Profile views" />
@@ -60,7 +60,6 @@ I'm a **full-stack engineer** with 3+ years of experience shipping production sy
         <img src="https://img.shields.io/badge/BullMQ-0D9488?style=flat-square" alt="BullMQ" />
         <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
       </p>
-      <a href="https://doctors.mitemavericksolutions.cloud"><img src="https://img.shields.io/badge/Doctors_app-Live-2ea44f?style=flat-square&logo=vercel&logoColor=white" alt="Doctors app — live" /></a>
       <a href="https://admin-tababti.mitemavericksolutions.cloud"><img src="https://img.shields.io/badge/Admin_dashboard-Live-2ea44f?style=flat-square&logo=vercel&logoColor=white" alt="Admin dashboard — live" /></a>
     </td>
     <td valign="top" width="50%">
@@ -72,7 +71,6 @@ I'm a **full-stack engineer** with 3+ years of experience shipping production sy
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
-      <a href="https://luminous-solutions.up.railway.app/"><img src="https://img.shields.io/badge/Platform-Live-2ea44f?style=flat-square&logo=railway&logoColor=white" alt="Platform — live" /></a>
     </td>
   </tr>
 </table>
